@@ -30,9 +30,9 @@ const SobreMi = () => {
               Creo firmemente en el activismo corporal y el bienestar emocional. En mi consulta y en talleres como MIND&BODY, busco que mis pacientes construyan una relación saludable consigo mismos, basada en el respeto y la compasión, reconociendo que nuestro valor personal va mucho más allá de la imagen física.
             </p>
           </div>
-          <button className="mt-8 bg-transparent text-texto-carbon font-sans font-bold text-lg px-6 py-3 rounded-full border-2 border-texto-carbon hover:bg-rosa-pastel transition-colors duration-300">
+          <a href="#servicios" className="inline-block mt-8 bg-transparent text-texto-carbon font-sans font-bold text-lg px-6 py-3 rounded-full border-2 border-texto-carbon hover:bg-rosa-pastel transition-colors duration-300">
             Conoce más sobre mi enfoque
-          </button>
+          </a>
         </div>
 
       </div>

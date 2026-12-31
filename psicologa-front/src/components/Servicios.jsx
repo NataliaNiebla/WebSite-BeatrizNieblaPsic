@@ -44,7 +44,7 @@ const Servicios = () => {
 
   // Reproducción automática cada 4 segundos
   useEffect(() => {
-    const intervalo = setInterval(siguienteImagen, 4000);
+    const intervalo = setInterval(() => setImagenActual((prev) => (prev + 1) % 4), 4000);
     return () => clearInterval(intervalo);
   }, []);
 
@@ -107,15 +107,15 @@ const Servicios = () => {
             ))}
 
             {/* Controles del Carrusel (Flechas) */}
-            <div className="absolute inset-0 flex items-center justify-between p-4 z-20 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+            <div className="absolute inset-0 flex items-center justify-between p-4 z-20 transition-opacity duration-300">
               <button 
-                onClick={anteriorImagen}
+                aria-label="Imagen anterior" onClick={anteriorImagen}
                 className="bg-white text-texto-carbon w-10 h-10 rounded-full flex items-center justify-center border-2 border-texto-carbon shadow-[2px_2px_0px_rgba(26,26,26,1)] hover:translate-y-[1px] hover:translate-x-[1px] hover:shadow-[0px_0px_0px_rgba(26,26,26,1)] transition-all font-bold text-xl"
               >
                 ←
               </button>
               <button 
-                onClick={siguienteImagen}
+                aria-label="Imagen siguiente" onClick={siguienteImagen}
                 className="bg-white text-texto-carbon w-10 h-10 rounded-full flex items-center justify-center border-2 border-texto-carbon shadow-[2px_2px_0px_rgba(26,26,26,1)] hover:translate-y-[1px] hover:translate-x-[1px] hover:shadow-[0px_0px_0px_rgba(26,26,26,1)] transition-all font-bold text-xl"
               >
                 →

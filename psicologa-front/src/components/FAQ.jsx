@@ -53,6 +53,8 @@ const FAQ = () => {
               {/* Botón de la Pregunta */}
               <button 
                 onClick={() => toggleFaq(index)}
+                aria-expanded={preguntaAbierta === index}
+                aria-controls={`faq-${index}`}
                 className="w-full text-left px-6 py-5 flex justify-between items-center bg-transparent focus:outline-none hover:bg-rosa-pastel/30 transition-colors"
               >
                 <span className="font-sans font-bold text-lg text-texto-carbon pr-4">
@@ -64,9 +66,7 @@ const FAQ = () => {
               </button>
 
               {/* Respuesta (Se oculta o muestra dependiendo del estado) */}
-              <div 
-                className={`overflow-hidden transition-all duration-300 ease-in-out ${preguntaAbierta === index ? 'max-h-48 border-t-2 border-texto-carbon/10' : 'max-h-0'}`}
-              >
+              <div id={`faq-${index}`} hidden={preguntaAbierta !== index} className="border-t-2 border-texto-carbon/10">
                 <p className="px-6 py-5 font-sans text-gray-700 leading-relaxed bg-white">
                   {faq.respuesta}
                 </p>

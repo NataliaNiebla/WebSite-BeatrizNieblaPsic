@@ -16,4 +16,10 @@
   h1, h2, h3, h4, h5, h6 {
     @apply font-serif font-semibold tracking-tight;
   }
+}@layer base {
+  :focus-visible { outline: 3px solid #1a1a1a; outline-offset: 3px; }
+  section[id] { scroll-margin-top: 6rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
 }

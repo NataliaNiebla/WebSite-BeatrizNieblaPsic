@@ -1,3 +1,5 @@
+import { instagramUrl } from '../contact.js'
+
 const Hero = () => {
   return (
     <section
@@ -29,9 +31,9 @@ const Hero = () => {
         </p>
 
         {/* Botón Principal */}
-        <button className="self-center bg-texto-carbon text-fondo-principal font-sans font-bold text-lg px-8 py-4 rounded-full border-2 border-texto-carbon transition-all duration-300 ease-out shadow-[6px_6px_0px_rgba(255,209,220,1)] hover:bg-gray-800 hover:-translate-y-1 hover:-translate-x-1 hover:shadow-[10px_10px_0px_rgba(255,209,220,1)] active:translate-y-[6px] active:translate-x-[6px] active:shadow-none">
+        <a href="#contacto" className="self-center bg-texto-carbon text-fondo-principal font-sans font-bold text-lg px-8 py-4 rounded-full border-2 border-texto-carbon transition-all duration-300 ease-out shadow-[6px_6px_0px_rgba(255,209,220,1)] hover:bg-gray-800 hover:-translate-y-1 hover:-translate-x-1 hover:shadow-[10px_10px_0px_rgba(255,209,220,1)] active:translate-y-[6px] active:translate-x-[6px] active:shadow-none">
           Agenda tu primera sesión
-        </button>
+        </a>
       </div>
 
       {/* COLUMNA DERECHA: Foto e Info de Beatriz */}
@@ -51,7 +53,7 @@ const Hero = () => {
               Psic. Beatriz Niebla
             </h3>
             <a
-              href="https://instagram.com/tu_usuario"
+              href={instagramUrl}
               target="_blank"
               rel="noopener noreferrer"
               className="mt-2 inline-flex items-center gap-2 bg-rosa-pastel text-texto-carbon font-sans font-bold text-xs sm:text-sm px-4 py-2 rounded-full border-2 border-texto-carbon shadow-[2px_2px_0px_rgba(26,26,26,1)] hover:translate-y-[2px] hover:translate-x-[2px] hover:shadow-none transition-all w-fit"

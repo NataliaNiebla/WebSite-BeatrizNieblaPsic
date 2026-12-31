@@ -1,0 +1,27 @@
+name: Verificar sitio
+on:
+  push:
+    paths:
+      - 'psicologa-front/**'
+      - '.github/workflows/verify.yml'
+  pull_request:
+    paths:
+      - 'psicologa-front/**'
+      - '.github/workflows/verify.yml'
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: psicologa-front
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: psicologa-front/.nvmrc
+          cache: npm
+          cache-dependency-path: psicologa-front/package-lock.json
+      - run: npm ci
+      - run: npm test
+      - run: npm run lint
+      - run: npm run build

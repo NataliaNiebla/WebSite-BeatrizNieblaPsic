@@ -4,6 +4,7 @@ import SobreMi from './components/SobreMi.jsx'
 import Servicios from './components/Servicios.jsx'
 import FAQ from './components/FAQ.jsx'
 import Contacto from './components/Contacto.jsx' 
+import WhatsApp from './components/WhatsApp.jsx'
 import Footer from './components/Footer.jsx'     
 
 function App() {
@@ -19,7 +20,8 @@ function App() {
         <Contacto /> 
       </main>
       
-      <Footer /> 
+      <Footer />
+      <WhatsApp />
     </div>
   )
 }

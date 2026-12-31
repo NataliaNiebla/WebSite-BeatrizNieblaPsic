@@ -1,0 +1,5 @@
+# Datos locales, credenciales y ajustes personales
+.claude/
+.env
+.env.*
+!.env.example
